@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.mhnoor{
+    background: #000;
+    color: white;
+}
+.kuch{
+    color: white;
+}
+
+.come{
+    background: #88c3d4;
+    color: white;
+}
+
+.some{
+    background: #bdbaba;
+}
+
+.somekuch{
+    background: #000;
+    color: antiquewhite;
+}
